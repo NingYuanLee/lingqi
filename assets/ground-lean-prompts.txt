@@ -1,0 +1,29 @@
+Built-in imagegen prompts, 2026-12-09
+
+- ground-lean-early.png: Between the standing and hovering reference drawings, closer to standing; the whole body leans about 20 degrees forward around planted hind paws, with short forepaws tucked off the ground. Preserve fur, scarf and bell, no head or tail, transparent background.
+- ground-lean-quarter.png: Between the near-upright and diagonal references, the entire torso leans about 30 degrees forward; both short forepaws remain above the ground, hind feet planted. Preserve the character and clothes, transparent background.
+- ground-lean-middle.png: Halfway between upright and horizontal references; entire body diagonally forward with short front paws hovering and hind feet planted. Preserve style and clothing, transparent background.
+- ground-lean-late.png: Halfway between standing and the four-legged reference, body leaning forward and down, short forepaws approaching the floor, planted rear paws. Preserve style and clothing, transparent background.
+
+- ground-front-inbetween.png: built-in imagegen; front-facing intermediate between the original standing body and front quadruped, torso and short front paws lowering together, rear feet planted, no head or tail, transparent background.
+
+- ground-side-front-mid.png: built-in imagegen; halfway between the selected right-facing and frontal four-paw bodies, short paws grounded, rounded mint fur, scarf and bell; no head or tail, transparent background.
+
+- ground-outer-front-knees.png: built-in imagegen; front-facing mascot body with forelegs resting down, hind knees visible on both sides, short paws, original colors, scarf and bell, no head or tail, transparent background.
+
+- ground-side-turn-inbetween.png: built-in imagegen; a single right-facing four-paw mascot keyframe halfway between the user-selected 03 side body and the 04 side-to-front body, with rounded hindquarters, short grounded legs, mint fur, red scarf and gold bell; no head, tail, duplicate outlines or background.
+
+- outer-kneel-step-lift.png: built-in imagegen; original mascot in early right-facing descent, one rear knee bent and planted, other rear foot lifted backward, short front paws raised, body tilting forward; no head or tail, transparent background.
+- outer-kneel-step-land.png: built-in imagegen; same descent after rear foot steps back and lands, body tilted forward, short front paws still hovering before landing; no head or tail, transparent background.
+- outer-upright-step-first.png: built-in imagegen; original right-facing standing body taking a small step with one short hind leg bent and lifted while the other remains planted; no head or tail, transparent background.
+- outer-upright-step-second.png: built-in imagegen; successive right-facing standing step, first foot planted and opposite hind foot lifted with bent knee, same body proportions; no head or tail, transparent background.
+
+- outer-kneel-rear-prep.png: built-in imagegen; original right-facing standing body, one hind knee bending while the other hind foot starts moving backwards, forelegs still resting at the chest, before forward lift and lean; no head or tail, transparent background.
+
+- outer-kneel-near-back-prep.png, outer-kneel-near-back-lift.png, outer-kneel-near-back-land.png: built-in imagegen; successive right-facing descent keyframes preserving the final pose's hind-leg identity: large near hind leg steps backward toward the tail and lands, small far hind leg supports under the front belly, short front paws lift and lower; preserve mascot style, no head or tail, transparent background.
+
+- outer-kneel-near-back-{prep,lift,land}-single-paw.png: built-in imagegen; edit each keyframe to use one compact rounded supporting hind paw with one continuous outline, while preserving the backward-moving near hind leg and the rest of the character; no head, tail or extra limbs, transparent background.
+
+- ground-side-forepaw-lift.png: built-in imagegen; right-facing quadruped in-between, outer foreleg attached at shoulder, short bent forepaw slightly raised, other feet grounded; no head, tail, extra paws or ghost outlines, transparent background.
+
+- outer-kneel-near-back-prep-rounded-paw.png: built-in imagegen; make the planted supporting hind paw vertically fuller, one cream paw with one contour, while preserving the raised near leg and character.

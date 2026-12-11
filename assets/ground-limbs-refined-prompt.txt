@@ -1,0 +1,11 @@
+Tool mode: built-in image_gen.imagegen, transparent_background=true.
+Output source: C:/Users/liyun/.codex/generated_images/01a25da5-93e5-7240-a025-e9ecf8688cdb/exec-a3d013f1-e515-418f-9677-d4d70059bd89.png
+Project reference asset: assets/ground-limbs-refined-right.png
+Edit target: assets/ground-user-reference-four-legs.png
+Identity/style reference: assets/lingqi-poses.png
+
+Final prompt:
+Use case: precise-object-edit. Asset: transparent raster sprite of Lingqi's HEADLESS, TAILLESS four-legged torso for a layered 2D desktop pet. Image 1 is the edit target, preserve its exact overall body silhouette, full rump volume, shoulder height, neck/scarf outline, gold bell, colours, hand-painted teal fur and cream paws. Image 2 is ONLY original character identity/style reference: do NOT add its head or tail. Redraw ONLY the four limbs of Image 1 to make a natural cute compact quadruped stance. Hind legs should have an anatomically readable folded knee/hock and narrow short ankle rather than fat straight columns: thighs belong tucked to the rump, cream rear paws small and compact, near hind paw remains at bottom left, far hind paw remains under belly around same original x position. Front limbs remain SHORT, sturdy, simple, elbows slightly bent and wrists upright, near foreleg connects at a lower forward shoulder and overlaps chest fur, far foreleg behind it but separately visible. Keep original four foot contact positions and overall body size. Do NOT lengthen limbs or raise shoulders, shrink rump, add fur masses on legs, add fifth legs, add floating paws, put legs side by side like human legs, or redesign the scarf. Keep one near and one far hind leg with intentional depth separation, and two front legs. A single sprite centred with generous transparent margin. Genuine alpha background, no cast shadow, no glow, no checkerboard, no labels, no text. Preserve a clean transparent empty neck opening above scarf.
+
+Runtime assembly:
+examples/refined_grounded_limbs.py isolates the redrawn bent thigh/calf and retains the complete established paw at its rigid ankle transform. The supporting paw is a fixed layer; visibility changes only by occlusion. The two-sided endpoints and affected strips are baked by examples/bake_grounded_middle.py. Original reference paintings are retained.
